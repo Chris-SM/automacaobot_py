@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.container{
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+.container form{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.radio{
+    display: grid;
+    grid-template-columns: repeat(2,6vw);
+    justify-items: center;
+}
+
+
+form{
+    border-radius: 0;
+    background-color: aqua;
+}
+
+form:hover{
+    border-radius: 100%;
+}

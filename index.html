@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="stilo.css">
+</head>
+
+<body>
+    <div class="container">
+        <form action="" method="get">
+            <label for="Nome">Nome: </label>
+            <input type="text" name="Nome" id="Nome">
+
+            <label for="Email">Email: </label>
+            <input type="email" name="email" id="email">
+
+            <label for="Senha">Senha: </label>
+            <input type="password" name="Senha" id="Senha">
+
+            <label for="Genero">Genero: </label>
+            <div class="radio">
+                <input type="radio" name="Genero" id="Masculino" value="Masculino">
+                <label for="Masculino">Masculino</label>
+
+                <input type="radio" name="Genero" id="Feminino" value="Feminino">
+                <label for="Feminino">Feminino</label>
+
+                <input type="radio" name="Genero" id="Trans" value="Trans">
+                <label for="Trans">Trans</label>
+
+                <input type="radio" name="Genero" id="NaoBinario" value="NaoBinario">
+                <label for="NaoBinario">Não-Binario</label>
+            </div>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</body>
+
+</html>
